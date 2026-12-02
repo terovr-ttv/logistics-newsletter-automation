@@ -1,0 +1,608 @@
+<style>
+/* ============================================================
+   BETWEEN THE LINES - newsletter template
+   HARDENED: scoped, theme-proof, responsive
+   ============================================================ */
+.btl-wrap {
+  --btl-navy:   #123c49;
+  --btl-red:    #823e45;
+  --btl-ink:    #1A1A1A;
+  --btl-muted:  #6B6B6B;
+  --btl-paper:  #efefef;
+}
+
+.btl-wrap, .btl-wrap * {
+  box-sizing: border-box !important;
+  -webkit-text-size-adjust: 100%;
+}
+.btl-wrap {
+  max-width: 780px;
+  margin: 0 auto !important;
+  padding: 20px !important;
+  background: #FFFFFF !important;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 17px !important;
+  line-height: 1.65 !important;
+  color: var(--btl-ink) !important;
+  text-align: left !important;
+}
+.btl-wrap h1, .btl-wrap h2, .btl-wrap h3, .btl-wrap p,
+.btl-wrap ul, .btl-wrap li, .btl-wrap blockquote, .btl-wrap table {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0;
+  font-weight: normal;
+  text-transform: none !important;
+  letter-spacing: normal;
+  color: inherit !important;
+  background: none;
+}
+.btl-wrap a {
+  color: var(--btl-navy) !important;
+  text-decoration: underline !important;
+  box-shadow: none !important;
+}
+.btl-wrap a:hover { color: var(--btl-red) !important; }
+
+.btl-mast {
+  border-top: 5px solid var(--btl-navy);
+  border-bottom: 2px solid var(--btl-red);
+  padding: 20px 0 16px !important;
+  margin-bottom: 36px;
+  text-align: center !important;
+}
+.btl-mast h1 {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 36px !important;
+  line-height: 1.1 !important;
+  letter-spacing: 3px !important;
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+  color: var(--btl-navy) !important;
+  margin: 0 0 8px !important;
+}
+.btl-mast .btl-mast-sub {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--btl-muted) !important;
+}
+
+.btl-label {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase !important;
+  font-weight: 700;
+  color: var(--btl-red) !important;
+  border-bottom: 2px solid var(--btl-navy);
+  padding-bottom: 6px !important;
+  margin-bottom: 20px !important;
+}
+
+.btl-section { margin-bottom: 44px; }
+
+.btl-opening {
+  background: var(--btl-paper);
+  border-left: 4px solid var(--btl-red);
+  padding: 20px 24px !important;
+  margin-bottom: 40px;
+}
+.btl-opening .btl-label { border: 0; margin-bottom: 10px !important; padding-bottom: 0 !important; }
+
+.btl-wrap h2 {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 25px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  color: var(--btl-navy) !important;
+  margin: 0 0 16px !important;
+}
+.btl-wrap h3 {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 18px !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+  color: var(--btl-navy) !important;
+  margin: 0 0 8px !important;
+}
+.btl-wrap p { margin: 0 0 16px !important; }
+.btl-wrap p:last-child { margin-bottom: 0 !important; }
+
+.btl-item { margin-bottom: 26px; }
+.btl-item:last-child { margin-bottom: 0; }
+.btl-item p { font-size: 16px !important; }
+
+.btl-cite {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 12px;
+  color: var(--btl-muted) !important;
+  white-space: nowrap;
+}
+
+.btl-quote {
+  margin: 28px 0 40px 0 !important;
+  padding: 4px 0 4px 24px !important;
+  border-left: 3px solid var(--btl-red) !important;
+  font-size: 20px !important;
+  line-height: 1.45 !important;
+  font-style: italic;
+  color: #333 !important;
+}
+.btl-quote cite {
+  display: block;
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 13px;
+  font-style: normal;
+  color: var(--btl-muted) !important;
+  margin-top: 10px;
+}
+
+.btl-bottom {
+  background: var(--btl-navy);
+  padding: 26px 28px !important;
+  margin-bottom: 44px;
+}
+.btl-bottom .btl-label {
+  color: #FFF !important;
+  border-bottom: 2px solid var(--btl-red);
+}
+.btl-bottom p { color: #F0F0EE !important; font-size: 18px !important; }
+
+.btl-foot {
+  border-top: 4px solid var(--btl-navy);
+  padding-top: 24px !important;
+  margin-bottom: 24px;
+  font-family: Helvetica, Arial, sans-serif !important;
+}
+.btl-foot .btl-foot-name {
+  font-size: 18px; font-weight: 700; color: var(--btl-navy) !important; margin-bottom: 4px;
+}
+.btl-foot .btl-foot-tag {
+  font-size: 14px; font-style: italic; color: var(--btl-muted) !important; margin-bottom: 18px;
+}
+.btl-foot table { width: 100% !important; border-collapse: collapse !important; margin-bottom: 18px !important; }
+.btl-foot td {
+  padding: 7px 0 !important;
+  border-bottom: 1px dotted #CCC !important;
+  font-size: 14px !important;
+  vertical-align: top;
+}
+.btl-foot td:first-child { font-weight: 600; }
+.btl-foot td:last-child { text-align: right; color: var(--btl-muted) !important; white-space: nowrap; padding-left: 12px !important; }
+.btl-foot .btl-foot-contact { font-size: 14px; line-height: 1.8; margin-bottom: 12px; }
+.btl-foot .btl-foot-copyright {
+  font-size: 11px;
+  color: var(--btl-muted) !important;
+  letter-spacing: 0.5px;
+  padding-top: 12px;
+  border-top: 1px solid #E5E5E5;
+  margin-top: 4px;
+}
+
+.btl-src {
+  border-top: 1px solid #DDD;
+  padding-top: 20px !important;
+  font-family: Helvetica, Arial, sans-serif !important;
+}
+.btl-src-toggle {
+  cursor: pointer;
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--btl-red) !important;
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  font-family: Helvetica, Arial, sans-serif !important;
+}
+.btl-src-toggle:after { content: " \25BE"; }
+.btl-src-toggle.btl-open:after { content: " \25B4"; }
+.btl-src-body { display: none; margin-top: 18px; font-size: 13px; color: #555 !important; line-height: 1.55; }
+.btl-src-body.btl-open { display: block; }
+.btl-src-note { font-style: italic; margin-bottom: 20px !important; color: var(--btl-muted) !important; }
+.btl-src-pub { margin-bottom: 20px; }
+.btl-src-pub-name { font-weight: 700; color: var(--btl-navy) !important; margin-bottom: 8px; font-size: 14px; }
+.btl-src-row {
+  padding-left: 14px !important;
+  border-left: 2px solid #EEE !important;
+  margin-bottom: 8px !important;
+}
+.btl-src-date { color: #999 !important; margin-right: 8px; white-space: nowrap; }
+.btl-src-row a { font-size: 13px !important; text-decoration: none !important; }
+.btl-src-row a:hover { text-decoration: underline !important; }
+
+/* --- Deck (italic subhead under section labels) --- */
+.btl-deck {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 15px !important;
+  font-style: italic !important;
+  color: var(--btl-muted) !important;
+  margin: -14px 0 22px 0 !important;
+  line-height: 1.4 !important;
+}
+
+/* --- Dropcap on first paragraph of Big Story --- */
+.btl-dropcap::first-letter {
+  float: left;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 66px;
+  line-height: 0.85;
+  font-weight: 700;
+  color: var(--btl-navy);
+  padding: 6px 12px 0 0;
+}
+
+/* --- By the Numbers callout --- */
+.btl-stats {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 16px !important;
+  background: var(--btl-paper) !important;
+  border-left: 4px solid var(--btl-navy) !important;
+  padding: 22px 24px !important;
+  margin: 28px 0 !important;
+}
+.btl-stat-num {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 30px !important;
+  font-weight: 700 !important;
+  color: var(--btl-red) !important;
+  line-height: 1 !important;
+  margin: 0 0 6px 0 !important;
+}
+.btl-stat-label {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 11px !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  color: var(--btl-navy) !important;
+  line-height: 1.35 !important;
+  margin: 0 !important;
+}
+
+/* --- Item meta row (topic tag) --- */
+.btl-item-meta {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-bottom: 8px !important;
+}
+.btl-item-tag {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  color: #FFFFFF !important;
+  background: var(--btl-navy) !important;
+  padding: 4px 9px !important;
+  border-radius: 2px !important;
+  line-height: 1 !important;
+}
+
+@media (max-width: 640px) {
+  .btl-wrap { font-size: 16px !important; padding: 12px !important; }
+  .btl-mast h1 { font-size: 24px !important; letter-spacing: 1.5px !important; }
+  .btl-mast .btl-mast-sub { font-size: 11px; letter-spacing: 1px; }
+  .btl-wrap h2 { font-size: 21px !important; }
+  .btl-wrap h3 { font-size: 17px !important; }
+  .btl-quote { font-size: 18px !important; padding-left: 16px !important; }
+  .btl-bottom { padding: 20px !important; }
+  .btl-bottom p { font-size: 17px !important; }
+  .btl-opening { padding: 16px 18px !important; }
+  .btl-foot td { display: block; width: 100% !important; border-bottom: 0 !important; padding: 2px 0 !important; }
+  .btl-foot td:first-child { padding-top: 8px !important; }
+  .btl-foot td:last-child { text-align: left !important; border-bottom: 1px dotted #CCC !important; padding-bottom: 8px !important; padding-left: 0 !important; }
+  .btl-src-row { padding-left: 10px !important; }
+  .btl-stats { grid-template-columns: repeat(2, 1fr) !important; padding: 18px !important; }
+  .btl-stat-num { font-size: 26px !important; }
+  .btl-dropcap::first-letter { font-size: 52px; padding-right: 8px; }
+  .btl-deck { font-size: 14px !important; margin: -10px 0 18px 0 !important; }
+}
+
+/* --- Print stylesheet --- */
+@media print {
+  .btl-wrap { max-width: 100% !important; padding: 0 !important; font-size: 11pt !important; background: #FFFFFF !important; }
+  .btl-mast h1 { font-size: 28pt !important; }
+  .btl-mast .btl-mast-sub { font-size: 9pt !important; }
+  .btl-wrap h2 { font-size: 18pt !important; }
+  .btl-wrap h3 { font-size: 13pt !important; }
+  .btl-section, .btl-item, .btl-stats, .btl-quote { page-break-inside: avoid; break-inside: avoid; }
+  .btl-bottom {
+    background: none !important;
+    border: 2px solid var(--btl-navy) !important;
+  }
+  .btl-bottom p, .btl-bottom .btl-label { color: var(--btl-ink) !important; }
+  .btl-item-tag {
+    background: none !important;
+    color: var(--btl-red) !important;
+    border: 1px solid var(--btl-red) !important;
+  }
+  .btl-src-toggle { display: none !important; }
+  .btl-src-body { display: block !important; }
+  .btl-src-row a { color: var(--btl-ink) !important; text-decoration: none !important; }
+  .btl-src-row a::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: var(--btl-muted);
+    word-break: break-all;
+  }
+}
+</style>
+
+
+<div class="btl-wrap">
+
+  <div class="btl-mast">
+    <h1>Between the Lines</h1>
+    <div class="btl-mast-sub">Issue No. 07 &nbsp;&middot;&nbsp; December 2026 &nbsp;&middot;&nbsp; Kelly Anderson Group / Impact Solutions</div>
+  </div>
+
+  <div class="btl-opening">
+    <div class="btl-label">Opening</div>
+    <p>Capacity, not demand, is doing the heavy lifting again this month. The SONAR spot rate climbed to $3.72 a mile, its highest level since early July, as Thanksgiving pulled drivers off the road and shippers paid up for what moved [FreightWaves]. Manufacturing logged an 11th straight month of expansion at 55.4 [FreightWaves], trailer orders stayed red hot [Transport Topics], and regulators finally moved the 2027 NOx rule to OMB [Transport Topics]. Inside: the EPA clock, FedEx's MD-11 exit, Buffett's rail legacy, and a West Coast rail backlog that could still bite Christmas.</p>
+  </div>
+
+  <div class="btl-section">
+    <div class="btl-label">The Big Story</div>
+    <div class="btl-deck">Eleven Republican senators want a final NOx rule by December 15. Engine makers and dealers want the same. Fleets just want to know what a 2027 truck will cost.</div>
+    <h2>The 2027 NOx rule is at OMB, and the entire truck supply chain is holding its breath</h2>
+    <p class="btl-dropcap">The long-awaited revision to EPA's heavy-duty NOx rule landed at the Office of Management and Budget on November 19, one step away from going into effect January 1 [Transport Topics]. The proposal keeps the more-than-80% cut in the NOx limit for model year 2027 engines, dropping it from 200 to 35 milligrams per brake horsepower-hour. What it does not yet make clear is how much manufacturers will pay in nonconformance penalties if their engines exceed that limit. For fleets trying to budget next year's truck buys, that number is everything.</p>
+
+    <div class="btl-stats">
+      <div>
+        <div class="btl-stat-num">55.4</div>
+        <div class="btl-stat-label">ISM Manufacturing PMI, 11th month of expansion</div>
+      </div>
+      <div>
+        <div class="btl-stat-num">$3.72</div>
+        <div class="btl-stat-label">SONAR spot rate per mile, a July high</div>
+      </div>
+      <div>
+        <div class="btl-stat-num">126%</div>
+        <div class="btl-stat-label">October trailer orders, year over year</div>
+      </div>
+      <div>
+        <div class="btl-stat-num">38.3%</div>
+        <div class="btl-stat-label">LA import boxes waiting 9+ days for rail</div>
+      </div>
+    </div>
+
+    <p>Senator Dave McCormick and ten Republican colleagues wrote to Administrator Lee Zeldin on November 24, urging a final rule no later than December 15 and asking EPA to set nonconformance penalties at 'the lowest legally defensible price point' [Transport Topics]. A day later, ATA, American Truck Dealers, and the Truck and Engine Manufacturers Association made the same ask of OMB, warning that without regulatory certainty, 'the truck industry faces the real prospect of being unable to produce or sell engines and trucks at the beginning of 2027' [Transport Topics].</p>
+
+    <blockquote class="btl-quote">
+      "Without immediate regulatory certainty and a workable path to product certification, the truck industry faces the real prospect of being unable to produce or sell engines and trucks at the beginning of 2027."
+      <cite>ATA, American Truck Dealers, and EMA, letter to OMB Director Russell Vought</cite>
+    </blockquote>
+
+    <p>The pressure is already showing up in equipment orders. ACT Research reported 35,800 net trailer orders in October, up 126% year over year, with Jennifer McNealy attributing the surge to 'customers ordering ahead of tariff-related price increases, healthier long-term profitability conditions for carriers, pent-up replacement demand and a sharply tighter driver supply' [Transport Topics]. FTR logged 38,385 orders and flagged the same pre-buy dynamic, noting that 'uncertainty around the rule and truck pricing could be shifting near-term capital spending toward trailers' [Transport Topics].</p>
+    <p>Beyond the penalty math, the rule would push the extended useful life requirement to model year 2030, scrap the extended warranty provision, and swap automatic engine derating for a visual or audible warning [Transport Topics]. Each of those changes has real implications for maintenance budgets and resale values. For safety and compliance teams, the next two weeks will determine whether 2027 arrives with a clear rulebook or with factories idle and dealers short on inventory.</p>
+  </div>
+
+  <div class="btl-section">
+    <div class="btl-label">Quick Takes</div>
+    <div class="btl-deck">What else moved the market this month.</div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Rail</span>
+      </div>
+      <h3>A third of LA and Long Beach import boxes have been sitting nine days or more</h3>
+      <p>On November 30, 38.3% of rail-bound import containers at the Port of Los Angeles had waited 9 or more days for a lift inland, with Long Beach at 35.9% and climbing for two straight weeks [FreightWaves]. Most of the aged boxes are BNSF-bound, still working through the backlog from October's 60-hour flood shutdown on the Southern Transcon. Williams-Sonoma already flagged the knock-on effect, citing rail and port congestion as a driver of higher expedited shipping costs [Supply Chain Dive].</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Fuel</span>
+      </div>
+      <h3>Diesel is still near $6, and Russian refinery strikes are adding a new wrinkle</h3>
+      <p>ATRI pegged 2025 fuel at 48.2 cents of a record $2.336 per mile in operating costs, with first-quarter 2026 fuel costs climbing another 5.9% [Transport Topics]. Now Ukrainian drone strikes have knocked Russian refinery throughput to about 3.2 million barrels a day in November, the lowest since 1998, tightening global diesel supply [Transport Topics]. Brent surged 4.2% to $94.24 on fresh Gulf tanker attacks even as analysts warn of a 2027 surplus [Transport Topics].</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Tech</span>
+      </div>
+      <h3>Augment's $100M Series B signals real traction for agentic AI in brokerage</h3>
+      <p>San Francisco-based Augment raised $100 million led by Generation Investment Management, bringing total funding to $210 million, with revenue up 20-fold since the start of 2026 [FreightWaves]. Customers including Arrive, Echo, Werner, Penske, and Schneider represent $100 billion in freight under management. Armstrong Transport Group says reps are handling two to three times as many loads using the Augie agent [Transport Topics].</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Drivers</span>
+      </div>
+      <h3>Insurance rates are spiking again, squeezing the carriers least able to absorb it</h3>
+      <p>Commercial auto insurance rates jumped in several regions, raising costs for truckers already running thin margins [Trucking Dive]. ATRI put 2025 truckload margins at 0.4% and refrigerated at 0.6%, leaving almost no cushion when premiums move. Established carriers with clean CSA scores and mature safety programs will fare best as underwriters sort the risk pool.</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">M&amp;A</span>
+      </div>
+      <h3>C.H. Robinson's $3B bond raise for RXO clears the ratings hurdle</h3>
+      <p>S&amp;P and Moody's held C.H. Robinson's investment-grade ratings on the new senior unsecured notes financing the RXO acquisition, though S&amp;P kept a negative outlook [FreightWaves]. CEO Dave Bozeman expects the deal to close in the first half of 2027. Moody's said margins at both companies 'should recover in 2027 as the annual contract bid cycle catches up with higher purchased transportation costs.'</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Autonomy</span>
+      </div>
+      <h3>Kodiak publishes its first safety report in six years ahead of a driverless IKEA launch</h3>
+      <p>Kodiak AI released its 2026 Voluntary Safety Self-Assessment on December 1, with its Autonomy Readiness Measure at 99% as of October end and a driverless highway run for IKEA on I-45 planned by December 31 [FreightWaves]. Kodiak's customer-owned trucks have logged roughly 58,000 paid driverless hours in the Permian since late 2024. The company has also signed a binding deal with DTL Transport for 75 driverless trucks.</p>
+    </div>
+  </div>
+
+  <div class="btl-section">
+    <div class="btl-label">What to Watch</div>
+    <div class="btl-deck">Stories worth tracking into next month.</div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Regulation</span>
+      </div>
+      <h3>NHTSA pushes AEB compliance out two years</h3>
+      <p>NHTSA extended the automatic emergency braking compliance deadline under FMVSS 127 to September 2031 for major automakers and 2032 for small-volume and final-stage manufacturers, citing technology that 'has not progressed as much as expected' [Transportation Today News]. Fleet buyers should expect spec and pricing shifts on both tractors and vocational chassis through the back half of the decade.</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Trade</span>
+      </div>
+      <h3>A new Section 301 round could pull forward Q1 freight</h3>
+      <p>The Trump administration proposed additional Section 301 tariffs ranging from 2.5% to 22.5% on imports from the 14 largest sourcing countries, with public hearings starting January 25 [The Loadstar]. Linerlytica says the news has not stopped a 15% drop in transpacific rates over four weeks, but another front-loading pulse before implementation would tighten domestic truck and intermodal capacity fast.</p>
+    </div>
+    <div class="btl-item">
+      <div class="btl-item-meta">
+        <span class="btl-item-tag">Labor</span>
+      </div>
+      <h3>Texas layoffs point to a softer Q1 in border freight</h3>
+      <p>Penske Logistics filed WARN notices for 199 El Paso and Laredo jobs effective March 1, and two CPC Logistics subsidiaries are cutting 170 jobs in Waxahachie by January 30 [FreightWaves]. Pair that with six transportation bankruptcies in recent months, and the first quarter looks like a shakeout along the US-Mexico corridor even as cross-border trade value keeps growing.</p>
+    </div>
+  </div>
+
+  <div class="btl-bottom">
+    <div class="btl-label">The Bottom Line</div>
+    <p>This month's story is a market tightening the way our industry prefers: through discipline, not demand. Spot rates rose because capacity thinned over the holiday, trailer orders are climbing because carriers can finally justify the spend, and regulators are being pushed to bring clarity rather than delay. Fleets that keep safety programs sharp, driver pipelines full, and spec decisions grounded in data will enter 2027 ready to capture the recovery others are still waiting on.</p>
+  </div>
+
+  <div class="btl-foot">
+    <div class="btl-foot-name">Kelly Anderson Group / Impact Solutions</div>
+    <div class="btl-foot-tag">Workforce development for the transportation industry since 1996.</div>
+
+    <table>
+      <tr>
+        <td>Final Mile Safety Trainer Program</td>
+        <td>P&amp;D fleets</td>
+      </tr>
+      <tr>
+        <td>Truckload Driver Finisher Program</td>
+        <td>Line-haul carriers</td>
+      </tr>
+      <tr>
+        <td>ELDT, e-Learning, Recruiting &amp; Retention</td>
+        <td>Consulting</td>
+      </tr>
+    </table>
+
+    <div class="btl-foot-contact">
+      <a href="https://www.kellyandersongroup.com">www.kellyandersongroup.com</a>
+      &nbsp;|&nbsp; <a href="tel:14174510853">(417) 451-0853</a>
+    </div>
+
+    <div class="btl-foot-copyright">
+      &copy; 2026 Kelly Anderson Group. Compiled from public industry reporting.
+    </div>
+  </div>
+
+  <div class="btl-src">
+    <button type="button" class="btl-src-toggle" onclick="
+      this.classList.toggle('btl-open');
+      this.nextElementSibling.classList.toggle('btl-open');
+    ">Sources</button>
+
+    <div class="btl-src-body">
+      <div class="btl-src-note">Compiled 2026-12-02 from 8 publications over the past 30 days.</div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">DC Velocity</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding" target="_blank" rel="noopener">Augment raises $100M in series B funding</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement" target="_blank" rel="noopener">Gartner survey finds low value of AI in procurement</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.dcvelocity.com/tech-infrastructure/e-commerce/219-7-million-consumers-shopped-from-thanksgiving-day-through-cyber-monday" target="_blank" rel="noopener">219.7 million consumers shopped from Thanksgiving Day through Cyber Monday</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/dhl-express-says-global-shipment-volumes-jumped-23-during-black-week" target="_blank" rel="noopener">DHL Express says global shipment volumes jumped 23% during “Black Week”</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.dcvelocity.com/logistics/warehousing/warehouse-utilization-drops-to-10-month-low-but-prices-stay-high" target="_blank" rel="noopener">Warehouse utilization drops to 10-month low, but prices stay high</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.dcvelocity.com/transportation/maritime-ocean/european-ports-see-delays-as-ships-return-to-the-suez-canal" target="_blank" rel="noopener">European ports see delays as ships return to the Suez Canal</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries" target="_blank" rel="noopener">Fleets and retailers balance Black Friday versus Cyber Monday appliance deliveries</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.dcvelocity.com/finance-strategy/insurance-firms-partner-to-handle-rising-logistics-threats" target="_blank" rel="noopener">Insurance firms partner to handle rising logistics threats</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.dcvelocity.com/tech-infrastructure/e-commerce/french-parcel-power-la-poste-groupe-gears-up-for-winter-peak" target="_blank" rel="noopener">French parcel power La Poste Groupe gears up for winter peak</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/cscmp-to-partner-with-manifest-conference-series" target="_blank" rel="noopener">CSCMP to partner with Manifest conference series</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">FreightWaves</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-02</span><a href="https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad" target="_blank" rel="noopener">How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in" target="_blank" rel="noopener">Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution" target="_blank" rel="noopener">Augment raises $100 million to expand AI agents across freight and distribution</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail" target="_blank" rel="noopener">More than a third of Port of Long Beach import containers wait 9 days or more for rail</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing" target="_blank" rel="noopener">FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/freight-distress-hits-texas-as-bankruptcies-layoffs-mount" target="_blank" rel="noopener">Freight distress hits Texas as bankruptcies, layoffs mount</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus" target="_blank" rel="noopener">U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/kodiak-safety-report-driverless-launch" target="_blank" rel="noopener">Kodiak rolls out updated driverless safety report ahead of IKEA launch</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/five-cargo-aircraft-damaged-in-airport-mishaps-since-september" target="_blank" rel="noopener">Five cargo aircraft damaged in airport mishaps since September</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.freightwaves.com/news/sonar-pricing-power-index-falls-to-66-as-thanksgiving-slows-freight" target="_blank" rel="noopener">SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">Supply Chain Dive</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/" target="_blank" rel="noopener">Walmart’s in-store Symbotic fulfillment system going live in 2027</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/" target="_blank" rel="noopener">Williams-Sonoma reports port congestion in the US, higher transport costs</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/" target="_blank" rel="noopener">Dole Packaged Foods to close plants to streamline supply chain</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.supplychaindive.com/news/adm-turns-to-biotechnology-to-navigate-protein-supply-risks/875883/" target="_blank" rel="noopener">ADM turns to biotechnology to navigate protein supply risks</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/" target="_blank" rel="noopener">Tyson takes steps to boost beef supply as production reset shows promise</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/" target="_blank" rel="noopener">BJ’s launches first wave of SKU reset</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/" target="_blank" rel="noopener">How Lego is leveraging automation with its latest Portugal factory</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.supplychaindive.com/news/unfi-cuts-distribution-center-energy-use-in-decarbonization-push/875514/" target="_blank" rel="noopener">UNFI cuts distribution center energy use in decarbonization push</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/" target="_blank" rel="noopener">How to choose a 3PL provider for warehousing</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/" target="_blank" rel="noopener">Navigating uncertainty: How to improve supply chain resilience in 2027</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">The Loadstar</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-02</span><a href="https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/" target="_blank" rel="noopener">Tradelanes: The ill wind that blows LatAm perishables shippers no good</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-02</span><a href="https://theloadstar.com/back-and-forth-air-and-sea-supply-chain-sentiment/" target="_blank" rel="noopener">Back and forth: air and sea supply chain sentiment</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-02</span><a href="https://theloadstar.com/dsvs-e14bn-schenker-bet-just-hit-a-ford-in-the-road/" target="_blank" rel="noopener">DSV’s €14bn Schenker bet just hit a Ford in the road</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-02</span><a href="https://theloadstar.com/berkshire-hathaway-announces-the-passing-of-warren-buffett/" target="_blank" rel="noopener">Berkshire Hathaway announces the passing of Warren Buffett</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/" target="_blank" rel="noopener">Casper Ellerbaek: when supplier diversification creates the illusion of resilience</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/" target="_blank" rel="noopener">Shifting trade flows bring airfreight opportunities for East Africa</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/ocean-freight-shippers-brace-for-bunker-price-rise-next-quarter/" target="_blank" rel="noopener">Ocean freight shippers brace for bunker price rise next quarter</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/gemini-partners-to-cut-more-port-calls-as-congestion-drags-down-reliability/" target="_blank" rel="noopener">Gemini partners to cut more port calls as congestion drags down reliability</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/" target="_blank" rel="noopener">Transpac rates still on the slide, despite prospect of more US tariffs</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/" target="_blank" rel="noopener">FedEx’s InPost bet shows last-mile ‘delivery problem’ needs a solution</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">Transport Advancement</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-24</span><a href="https://www.transportadvancement.com/press-statements/equip-auto-expands-into-sub-saharan-africa-and-announces-the-launch-of-equip-auto-c-te-d-ivoire/" target="_blank" rel="noopener">EQUIP AUTO expands into sub-Saharan Africa and announces the launch of EQUIP AUTO Côte d’Ivoire</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-19</span><a href="https://www.transportadvancement.com/news/choosing-diesel-performance-parts-for-better-towing-efficiency-and-reliability/" target="_blank" rel="noopener">Choosing Diesel Performance Parts for Better Towing, Efficiency, and Reliability</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-18</span><a href="https://www.transportadvancement.com/shipping-port/bio-based-hull-coatings-lower-commercial-shipping-costs/" target="_blank" rel="noopener">Bio Based Hull Coatings Lower Commercial Shipping Costs</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-18</span><a href="https://www.transportadvancement.com/shipping-port/blockchain-integration-secures-maritime-logistics-chains/" target="_blank" rel="noopener">Blockchain Integration Secures Maritime Logistics Chains</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-18</span><a href="https://www.transportadvancement.com/shipping-port/smart-port-systems-accelerate-industrial-goods-transit/" target="_blank" rel="noopener">Smart Port Systems Accelerate Industrial Goods Transit</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-18</span><a href="https://www.transportadvancement.com/shipping-port/dynamic-port-pricing-manage-congestion-and-peak-demand/" target="_blank" rel="noopener">Dynamic Port Pricing Manage Congestion and Peak Demand</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-18</span><a href="https://www.transportadvancement.com/shipping-port/rise-of-short-sea-shipping-in-regional-trade/" target="_blank" rel="noopener">Rise of Short-Sea Shipping in Regional Trade</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-13</span><a href="https://www.transportadvancement.com/shipping-port/smart-containers-advancing-real-time-global-cargo-monitoring/" target="_blank" rel="noopener">Smart Containers Advancing Real-Time Global Cargo Monitoring</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-12</span><a href="https://www.transportadvancement.com/shipping-port/wind-assisted-propulsion-systems-aiding-merchant-shipping/" target="_blank" rel="noopener">Wind-Assisted Propulsion Systems Aiding Merchant Shipping</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-12</span><a href="https://www.transportadvancement.com/shipping-port/advancing-defense-against-gps-spoofing-on-trade-routes/" target="_blank" rel="noopener">Advancing Defense Against GPS Spoofing on Trade Routes</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">Transport Topics</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/trailer-orders-october-dip" target="_blank" rel="noopener">Trailer orders stay high despite October dip</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/ohio-state-truck-research" target="_blank" rel="noopener">Ohio State expands heavy-duty truck testing research</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/russia-ramps-diesel-imports" target="_blank" rel="noopener">Diesel powerhouse Russia ramps up imports after drone strikes</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/oil-prices-surplus-warnings" target="_blank" rel="noopener">Oil prices surge amid fresh attacks, surplus warnings</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/screwworm-cases-november" target="_blank" rel="noopener">Screwworm cases tripled in November</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/augment-raises-100m-logistics" target="_blank" rel="noopener">Augment raises $100 million for logistics AI software</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency" target="_blank" rel="noopener">EDGE TOPKIT+® maximizes fuel efficiency</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/fedex-buys-boeing-cargo-jets" target="_blank" rel="noopener">FedEx buys 16 Boeing cargo jets to replace aging MD-11 fleet</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/2026-us-capitol-christmas-tree" target="_blank" rel="noopener">Over the river and through the woods from Idaho to D.C.</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.ttnews.com/articles/republicans-epa-nox-2027" target="_blank" rel="noopener">Republicans push EPA to speed up rulemaking on NOx emissions</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">Transportation Today News</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://transportationtodaynews.com/news/39377-faa-selects-colorado-airport-for-digital-tower-technology/" target="_blank" rel="noopener">FAA selects Colorado airport for digital tower technology</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://transportationtodaynews.com/news/39373-amtrak-reports-surge-in-ridership-to-37-1-million/" target="_blank" rel="noopener">Amtrak reports surge in ridership to 37.1 million</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://transportationtodaynews.com/news/39387-nhtsa-extends-automatic-emergency-braking-compliance-deadline-by-two-years/" target="_blank" rel="noopener">NHTSA extends automatic emergency braking compliance deadline by two years</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://transportationtodaynews.com/news/39381-georgia-ports-authority-backs-union-pacific-norfolk-southern-merger/" target="_blank" rel="noopener">Georgia Ports Authority backs Union Pacific-Norfolk Southern merger</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://transportationtodaynews.com/news/39355-amtrak-office-of-inspector-general-says-weak-grant-oversight-led-to-noncompliance/" target="_blank" rel="noopener">Amtrak Office of Inspector General says weak grant oversight led to noncompliance</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://transportationtodaynews.com/news/39352-union-pacific-norfolk-southern-ceos-say-rail-must-become-easier-to-use/" target="_blank" rel="noopener">Union Pacific, Norfolk Southern CEOs say rail must become easier to use</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://transportationtodaynews.com/news/39349-colorado-receives-9-1m-additional-emergency-relief-funds/" target="_blank" rel="noopener">Colorado receives $9.1M additional emergency relief funds</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://transportationtodaynews.com/news/39358-massachusetts-bay-transportation-authority-receives-federal-go-ahead-for-engineering-phase-of-green-line-project/" target="_blank" rel="noopener">Massachusetts Bay Transportation Authority receives federal go-ahead for engineering phase of Green Line project</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-24</span><a href="https://transportationtodaynews.com/news/39367-massachusetts-bay-transportation-authority-releases-2027-construction-schedule/" target="_blank" rel="noopener">Massachusetts Bay Transportation Authority releases 2027 construction schedule</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-24</span><a href="https://transportationtodaynews.com/news/39370-marta-init-celebrate-rail-faregate-and-vending-machine-modernization/" target="_blank" rel="noopener">MARTA, INIT celebrate rail faregate and vending machine modernization</a></div>
+      </div>
+      <div class="btl-src-pub">
+        <div class="btl-src-pub-name">Trucking Dive</div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.truckingdive.com/spons/podcast-the-long-haul/831206/" target="_blank" rel="noopener">[Podcast] The Long Haul</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.truckingdive.com/news/wattev-opens-charging-station-at-port-of-oakland/875681/" target="_blank" rel="noopener">WattEV opens charging station at Port of Oakland</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-12-01</span><a href="https://www.truckingdive.com/news/xpo-sets-eyes-on-growth-through-greater-ai-use/875899/" target="_blank" rel="noopener">XPO sets eyes on growth through greater AI use</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.truckingdive.com/news/commercial-auto-insurance-rates-spike-in-some-areas/875565/" target="_blank" rel="noopener">Commercial auto insurance rates spike in some areas</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.truckingdive.com/news/idaho-transportation-department-picks-quarterhill-for-18m-project/874917/" target="_blank" rel="noopener">Idaho Transportation Department picks Quarterhill for $1.8M project</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.truckingdive.com/news/phone-based-payments-platform-adds-refuel-to-its-mix/875724/" target="_blank" rel="noopener">Phone-based payments platform adds Refuel to its mix</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-30</span><a href="https://www.truckingdive.com/spons/preparing-your-fleet-for-el-nino-means-giving-drivers-alerts-they-can-act-o/875436/" target="_blank" rel="noopener">Preparing your fleet for El Niño means giving drivers alerts they can act on</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://www.truckingdive.com/news/kodiak-delivers-first-western-star-trucks-for-atlas-energys-growing-autono/874717/" target="_blank" rel="noopener">Kodiak delivers first Western Star trucks for Atlas Energy’s growing autonomous fleet</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-25</span><a href="https://www.truckingdive.com/news/hub-group-granted-another-extension-to-file-late-quarterly-results/875642/" target="_blank" rel="noopener">Hub Group granted another extension to file late quarterly results</a></div>
+        <div class="btl-src-row"><span class="btl-src-date">2026-11-24</span><a href="https://www.truckingdive.com/news/ev-realty-to-expand-charging-network-in-california/875379/" target="_blank" rel="noopener">EV Realty to expand charging network in California</a></div>
+      </div>
+    </div>
+  </div>
+
+</div>
